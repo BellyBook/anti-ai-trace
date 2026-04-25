@@ -1,0 +1,18 @@
+{
+  "name": "anti-ai-trace",
+  "version": "0.1.0",
+  "description": "反 AI 识别工具：暗水印归零 → JPEG 有损中转 → 元数据剥离 → PNG 净化",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "scrub": "bun src/scrub.ts",
+    "scrub:batch": "bun src/scrub.ts"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "typescript": "~6.0.2"
+  }
+}

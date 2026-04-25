@@ -1,0 +1,7 @@
+node_modules/
+dist/
+inputs/*
+outputs/*
+!inputs/.gitkeep
+!outputs/.gitkeep
+*.metadata.json
